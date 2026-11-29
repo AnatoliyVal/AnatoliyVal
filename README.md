@@ -12,7 +12,7 @@
 ```json
 {
   "name": "Anatoliy",
-  "role": "Front-end Developer",
+  "role": "Software Engineer",
   "education": "Computer Science, Lviv Polytechnic",
   "core_stack": ["JavaScript (ES6+)", "TypeScript", "React"],
   "state_management": ["Zustand"],
