@@ -19,30 +19,6 @@ I build web applications, APIs and automation tools, with a focus on clear archi
 | Data | PostgreSQL, Prisma, SQLAlchemy, SQLite, Firebase |
 | Engineering | Git, GitHub Actions, Docker, REST APIs, automated testing, Vite |
 
-## Selected projects
-
-### LPNU Smart Booking
-A classroom booking MVP with availability checks, approval workflows and key handover tracking. Integrates the official university timetable and enforces permissions in the API.
-
-**React · TypeScript · NestJS · PostgreSQL · Prisma**
-
-### Poligram — Dormitory Verification
-A Telegram-based service for resident verification and dormitory group access. Includes Google sign-in, roster checks, administrator permissions and verification analytics.
-
-**Python · FastAPI · python-telegram-bot · SQLAlchemy · SQLite / PostgreSQL**
-
-### Dormitory Support Bot
-A Telegram support service with request routing by dormitory and category, FAQ navigation, operator replies and follow-up conversations.
-
-**Python · python-telegram-bot · PostgreSQL · Northflank**
-
-### Kreseya
-A BIM procurement prototype connecting IFC building elements with procurement requests, supplier offers and comparison workflows.
-
-**React · TypeScript · Node.js · Express · SQLite**
-
-*Some project repositories are private. The descriptions above cover their general scope.*
-
 ## Contact
 
 [anatolia.valoviy@gmail.com](mailto:anatolia.valoviy@gmail.com)
